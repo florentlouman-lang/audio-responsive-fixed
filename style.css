@@ -1,0 +1,17 @@
+
+body { font-family: sans-serif; background:#f3f3f3; padding:10px; margin:0; }
+.app { max-width:900px; margin:auto; background:white; padding:15px; border-radius:12px; }
+h1 { text-align:center; font-size:1.4rem; }
+.dropzone { border:1px dashed #999; padding:15px; border-radius:10px; text-align:center; }
+.btn { padding:12px; border-radius:8px; border:none; background:#2563eb; color:white; cursor:pointer; width:100%; margin:5px 0; }
+.btn.secondary { background:#e5e5e5; color:#000; }
+.controls { margin-top:20px; display:grid; gap:18px; }
+.slider-box label { font-size:0.9rem; }
+input[type=range] { width:100%; }
+#waveform { width:100%; height:160px; background:#111; border-radius:10px; margin-top:15px; }
+
+@media(max-width:600px){
+  .btn{padding:14px; font-size:1rem;}
+  h1{font-size:1.1rem;}
+  #waveform{height:120px;}
+}
